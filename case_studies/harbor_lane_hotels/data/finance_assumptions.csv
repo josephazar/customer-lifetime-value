@@ -1,0 +1,9 @@
+assumption,value,unit,note
+points_cost_usd_per_point,0.005,USD,accrued cost of one loyalty point when it is earned
+points_earned_per_usd,10.0,points,"on room revenue of direct_web, call_center and gds stays, before tier bonus"
+award_points_per_night_city,12000.0,points,points redeemed for one award night at a city hotel
+award_points_per_night_resort,18000.0,points,points redeemed for one award night at a resort
+annual_discount_rate,0.1,per year,finance's rate for discounting future margin
+return20_discount,0.2,share of room rate,"the second-stay offer: 20% off the room rate, direct bookings only"
+campaign_email_cost_usd,0.04,USD per email sent,platform cost of the 2024 campaign
+campaign_fixed_cost_usd,4500.0,USD,design and set-up cost of the 2024 campaign

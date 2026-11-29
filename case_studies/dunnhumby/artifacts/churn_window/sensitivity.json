@@ -1,0 +1,63 @@
+{
+  "pipeline_window_days": 14,
+  "pseudo_end_day": 600,
+  "windows": [
+    14,
+    21,
+    30,
+    60
+  ],
+  "label_agreement_14_vs_21": 0.9122947537044452,
+  "label_agreement_note": "share of repeat households given the same end-of-data churn label by the two windows (artifacts/churn_window/label_agreement.csv)",
+  "by_window": [
+    {
+      "window_days": 14,
+      "label_n_households": 2491,
+      "label_n_flagged": 701,
+      "label_flag_rate": 0.281413087113609,
+      "label_n_flagged_returned": 594,
+      "label_share_flagged_returned": 0.8473609129814551,
+      "cohort_size": 1794,
+      "event_rate": 0.23745819397993312,
+      "coxph_ridge_test_c_index_ipcw": 0.736565158978952,
+      "n_test": 359
+    },
+    {
+      "window_days": 21,
+      "label_n_households": 2491,
+      "label_n_flagged": 546,
+      "label_flag_rate": 0.21918908069048576,
+      "label_n_flagged_returned": 444,
+      "label_share_flagged_returned": 0.8131868131868132,
+      "cohort_size": 1946,
+      "event_rate": 0.16289825282631037,
+      "coxph_ridge_test_c_index_ipcw": 0.6855417468930509,
+      "n_test": 390
+    },
+    {
+      "window_days": 30,
+      "label_n_households": 2491,
+      "label_n_flagged": 420,
+      "label_flag_rate": 0.1686069851465275,
+      "label_n_flagged_returned": 327,
+      "label_share_flagged_returned": 0.7785714285714286,
+      "cohort_size": 2053,
+      "event_rate": 0.1256697515830492,
+      "coxph_ridge_test_c_index_ipcw": 0.6389570091587008,
+      "n_test": 411
+    },
+    {
+      "window_days": 60,
+      "label_n_households": 2491,
+      "label_n_flagged": 245,
+      "label_flag_rate": 0.0983540746688077,
+      "label_n_flagged_returned": 177,
+      "label_share_flagged_returned": 0.7224489795918367,
+      "cohort_size": 2241,
+      "event_rate": 0.0785363676929942,
+      "coxph_ridge_test_c_index_ipcw": 0.7278212438668612,
+      "n_test": 449
+    }
+  ],
+  "downstream_model": "CoxPH, ridge penalizer 0.1, stage 06 features, 60/20/20 event-stratified split"
+}

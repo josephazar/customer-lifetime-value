@@ -1,0 +1,7 @@
+property_id,property_name,property_type,opened_on,cost_per_occupied_night_usd,occupancy_tax_rate
+RIV,Harbor Lane Riverside,city,2009-05-01,32.0,0.145
+CEN,Harbor Lane Central,city,2014-09-15,30.0,0.145
+AIR,Harbor Lane Airport,city,2017-03-01,26.0,0.13
+BAY,Harbor Lane Bayfront Resort,resort,2011-06-01,44.0,0.11
+PIN,Harbor Lane Pine Ridge Resort,resort,2015-12-01,46.0,0.1
+CAN,Harbor Lane Canyon Springs Resort,resort,2023-10-01,48.0,0.1

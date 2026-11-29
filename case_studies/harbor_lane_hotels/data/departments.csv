@@ -1,0 +1,11 @@
+department_code,description,revenue_type,contribution_margin_rate
+ROOM,"Room charge, one line per night (zero on award nights)",room,1.0
+TAX,Occupancy tax collected for the city or county,tax,0.0
+FNB,Food and beverage,ancillary,0.32
+PARK,Parking,ancillary,0.8
+SPA,Spa treatments,ancillary,0.38
+MINIBAR,Minibar,ancillary,0.45
+MISC,"Laundry, phone and other services",ancillary,0.5
+ADJ,Adjustment or rebate on the bill (usually negative),adjustment,1.0
+NOSHOW,No-show fee,fee,1.0
+LATECXL,Late-cancellation fee,fee,1.0

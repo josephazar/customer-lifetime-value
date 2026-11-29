@@ -1,0 +1,41 @@
+{
+  "landmark_day": 500,
+  "eligible_households": 1794,
+  "event_rate": 0.23745819397993312,
+  "n_events": 426,
+  "events_last_basket_within_2x_window_of_max_day": {
+    "definition": "events whose last basket is 15 to 28 days before DAY 711",
+    "n": 216,
+    "share": 0.5070422535211268
+  },
+  "event_time_stats": {
+    "min": 3.0,
+    "median": 211.0,
+    "max": 211.0
+  },
+  "top_abs_corr_with_event_time": {
+    "last_gap_pre": -0.2931,
+    "avg_gap_pre": -0.267,
+    "p90_gap_pre": -0.2323,
+    "median_gap_pre": -0.2313,
+    "std_gap_pre": -0.2065,
+    "unique_departments_pre": 0.1935,
+    "unique_products_total_pre": 0.1817,
+    "HAS_DEMOGRAPHICS": 0.1691,
+    "spend_last_90d_pre_t0": 0.1613,
+    "total_spend_pre": 0.1603
+  },
+  "top_abs_corr_with_event_observed": {
+    "spend_last_90d_pre_t0": -0.2592,
+    "HAS_DEMOGRAPHICS": -0.2549,
+    "unique_products_total_pre": -0.254,
+    "p90_gap_pre": 0.2487,
+    "total_spend_pre": -0.2481,
+    "spend_last_30d_pre_t0": -0.2446,
+    "avg_gap_pre": 0.2434,
+    "std_gap_pre": 0.2423,
+    "hh_size_ord": -0.2409,
+    "purchase_rate_pre": -0.2407
+  },
+  "features_with_abs_corr_gt_0p70": []
+}

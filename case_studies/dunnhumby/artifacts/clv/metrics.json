@@ -1,0 +1,237 @@
+{
+  "calibration_end_day": 450,
+  "holdout_end_day": 630,
+  "horizon_days": 180,
+  "shifted_feature_cutoff_day": 270,
+  "target": "undiscounted total spend per household in DAY 451..630",
+  "n_train": 1498,
+  "n_val": 375,
+  "n_test": 625,
+  "ml_feature_window_days": 270,
+  "btyd_bgnbd_penalizer": 0.0,
+  "btyd_bgnbd_params": {
+    "r": 1.3986550345001356,
+    "alpha": 9.809804198249235,
+    "a": 0.04068761161969223,
+    "b": 21.549238382514638
+  },
+  "btyd_gamma_gamma_params": {
+    "p": 0.3685305615674809,
+    "q": 3.6759432595820924,
+    "v": 267.4785072153202
+  },
+  "headline_protocol": "time_shifted",
+  "protocols": {
+    "same_window": {
+      "results": {
+        "LinearRegression": {
+          "mae": 336.60124071392283,
+          "rmse": 489.33988127567983,
+          "r2": 0.7395972237378683,
+          "pearson_r": 0.8600845559616145,
+          "total_pred_over_actual": 1.0027488220715168,
+          "val_mae": 294.90107240239234
+        },
+        "RandomForest": {
+          "mae": 346.5948484554719,
+          "rmse": 496.2650768344153,
+          "r2": 0.7321745681967875,
+          "pearson_r": 0.8570503297172383,
+          "total_pred_over_actual": 1.0179529689732643,
+          "val_mae": 310.5729095659282
+        },
+        "XGBoost": {
+          "mae": 348.1698905830079,
+          "rmse": 503.7063814133705,
+          "r2": 0.724082471368225,
+          "pearson_r": 0.8527267073117549,
+          "total_pred_over_actual": 1.0143471080319948,
+          "val_mae": 304.01954391601566
+        },
+        "BTYD_GG": {
+          "mae": 359.5710835886268,
+          "rmse": 545.074947189891,
+          "r2": 0.6769000964739027,
+          "pearson_r": 0.8273648384328665,
+          "total_pred_over_actual": 0.9315249291880788,
+          "val_mae": 330.43974168497454
+        }
+      },
+      "best_by_val_mae": "LinearRegression",
+      "ml_mae_spread": 11.56864986908505,
+      "paired_bootstrap": {
+        "BTYD_GG_minus_LinearRegression": {
+          "mae_diff": 22.969842874703943,
+          "mae_diff_ci95": [
+            3.9214171414852514,
+            43.71202384785599
+          ],
+          "rmse_diff": 55.735065914211134,
+          "rmse_diff_ci95": [
+            22.62753511695833,
+            87.79934942393903
+          ]
+        },
+        "BTYD_GG_minus_RandomForest": {
+          "mae_diff": 12.976235133154887,
+          "mae_diff_ci95": [
+            -7.113780529212357,
+            32.77750558735687
+          ],
+          "rmse_diff": 48.80987035547565,
+          "rmse_diff_ci95": [
+            20.03551055751611,
+            76.17076030630763
+          ]
+        },
+        "BTYD_GG_minus_XGBoost": {
+          "mae_diff": 11.401193005618893,
+          "mae_diff_ci95": [
+            -8.688866033039508,
+            31.98052959644473
+          ],
+          "rmse_diff": 41.368565776520484,
+          "rmse_diff_ci95": [
+            12.282593031743104,
+            70.97032395072141
+          ]
+        },
+        "RandomForest_minus_LinearRegression": {
+          "mae_diff": 9.993607741549056,
+          "mae_diff_ci95": [
+            -0.8666025711057969,
+            21.236998558358447
+          ],
+          "rmse_diff": 6.925195558735481,
+          "rmse_diff_ci95": [
+            -15.29641512149319,
+            28.836595880959408
+          ]
+        },
+        "XGBoost_minus_LinearRegression": {
+          "mae_diff": 11.56864986908505,
+          "mae_diff_ci95": [
+            -1.1113236513025397,
+            25.034930042181934
+          ],
+          "rmse_diff": 14.36650013769065,
+          "rmse_diff_ci95": [
+            -12.91375594927985,
+            43.55589136113265
+          ]
+        }
+      },
+      "xgb_best_iteration": 134,
+      "max_day_used_for_fitting": 630,
+      "n_ml_train": 1498,
+      "n_ml_val": 375
+    },
+    "time_shifted": {
+      "results": {
+        "LinearRegression": {
+          "mae": 353.6908106331504,
+          "rmse": 532.0583608311288,
+          "r2": 0.6921473262559757,
+          "pearson_r": 0.8536797949172207,
+          "total_pred_over_actual": 1.0861385853897372,
+          "val_mae": 318.9951656595088
+        },
+        "RandomForest": {
+          "mae": 360.9265925163608,
+          "rmse": 532.4626275226578,
+          "r2": 0.6916793254787028,
+          "pearson_r": 0.844274094562112,
+          "total_pred_over_actual": 1.0823596375187172,
+          "val_mae": 345.7105212814201
+        },
+        "XGBoost": {
+          "mae": 377.96729928515623,
+          "rmse": 513.0573090375453,
+          "r2": 0.7137429815486414,
+          "pearson_r": 0.8484583655817616,
+          "total_pred_over_actual": 1.0626766206725904,
+          "val_mae": 346.63684241861984
+        },
+        "BTYD_GG": {
+          "mae": 359.5710835886268,
+          "rmse": 545.074947189891,
+          "r2": 0.6769000964739027,
+          "pearson_r": 0.8273648384328665,
+          "total_pred_over_actual": 0.9315249291880788,
+          "val_mae": 304.6916797922689
+        }
+      },
+      "best_by_val_mae": "BTYD_GG",
+      "ml_mae_spread": 24.27648865200581,
+      "paired_bootstrap": {
+        "BTYD_GG_minus_LinearRegression": {
+          "mae_diff": 5.880272955476357,
+          "mae_diff_ci95": [
+            -19.455179960328955,
+            29.92428443223584
+          ],
+          "rmse_diff": 13.016586358762197,
+          "rmse_diff_ci95": [
+            -33.98382941832739,
+            58.70346811531394
+          ]
+        },
+        "BTYD_GG_minus_RandomForest": {
+          "mae_diff": -1.3555089277340358,
+          "mae_diff_ci95": [
+            -26.673663097786815,
+            23.471672053076794
+          ],
+          "rmse_diff": 12.612319667233123,
+          "rmse_diff_ci95": [
+            -40.06110019439959,
+            62.62764975934185
+          ]
+        },
+        "BTYD_GG_minus_XGBoost": {
+          "mae_diff": -18.396215696529453,
+          "mae_diff_ci95": [
+            -41.441497163220056,
+            4.971829318539245
+          ],
+          "rmse_diff": 32.017638152345626,
+          "rmse_diff_ci95": [
+            -6.011884317929661,
+            73.32728142177069
+          ]
+        },
+        "RandomForest_minus_LinearRegression": {
+          "mae_diff": 7.235781883210393,
+          "mae_diff_ci95": [
+            -8.82714155163212,
+            22.184098841280242
+          ],
+          "rmse_diff": 0.4042666915290738,
+          "rmse_diff_ci95": [
+            -45.637490713798165,
+            38.5772868419826
+          ]
+        },
+        "XGBoost_minus_LinearRegression": {
+          "mae_diff": 24.27648865200581,
+          "mae_diff_ci95": [
+            2.0986821037076484,
+            43.99051783434793
+          ],
+          "rmse_diff": -19.00105179358343,
+          "rmse_diff_ci95": [
+            -81.34331662632508,
+            25.321370270492583
+          ]
+        }
+      },
+      "xgb_best_iteration": 36,
+      "max_day_used_for_fitting": 450,
+      "n_ml_train": 1496,
+      "n_ml_val": 375,
+      "btyd_penalizer_day270_selection_fit": 0.0
+    }
+  },
+  "selection_rule": "min validation MAE within each protocol; test reported once",
+  "bootstrap": "paired, 2000 resamples of test households, percentile 95% intervals"
+}

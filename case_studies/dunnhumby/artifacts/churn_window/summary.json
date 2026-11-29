@@ -1,0 +1,31 @@
+{
+  "n_gaps": 273039,
+  "gap_stats": {
+    "median": 2.0,
+    "mean": 5.6697358252850325,
+    "p90": 12.0,
+    "p95": 20.0,
+    "p99": 54.0
+  },
+  "elbow_kneedle_day": 16,
+  "elbow_max_curvature_day": 3,
+  "elbow_method_note": "Kneedle preferred: the empirical-CDF second derivative amplifies noise and peaks on the 2-3d within-week cliff, which is cadence, not a churn boundary.",
+  "pct_zero_gaps_raw": 0.1840579550906647,
+  "elbow_kneedle_day_same_day_collapsed": 16,
+  "candidate_windows": [
+    14,
+    21,
+    30,
+    45,
+    60
+  ],
+  "event_rate_by_window": {
+    "14": 0.315979175010012,
+    "21": 0.22827392871445734,
+    "30": 0.18061674008810572,
+    "45": 0.13496195434521427,
+    "60": 0.10092110532639167
+  },
+  "chosen_window_days": 14,
+  "cdf_at_chosen_window": 0.923765469401807
+}

@@ -1,0 +1,49 @@
+{
+  "n_households": 2500,
+  "landmark_day": 500,
+  "max_day": 711,
+  "churn_window_days": 14,
+  "n_landmark_cohort": 1794,
+  "n_not_in_cohort": 706,
+  "status_day711_counts": {
+    "Active": 1708,
+    "Inactive > 14 days": 792
+  },
+  "status_day711_share": {
+    "Active": 0.6832,
+    "Inactive > 14 days": 0.3168
+  },
+  "risk_tier_day500_counts": {
+    "Low Risk": 1076,
+    "Medium Risk": 448,
+    "High Risk": 270
+  },
+  "risk_tier_day500_backtest": {
+    "Low Risk": {
+      "n_cohort": 1076,
+      "share_of_cohort": 0.5997770345596433,
+      "churned_after_day500_rate_all": 0.11988847583643122,
+      "n_test": 203,
+      "churned_after_day500_rate_test": 0.1330049261083744,
+      "inactive_at_day711_rate": 0.11988847583643122
+    },
+    "Medium Risk": {
+      "n_cohort": 448,
+      "share_of_cohort": 0.24972129319955408,
+      "churned_after_day500_rate_all": 0.34375,
+      "n_test": 94,
+      "churned_after_day500_rate_test": 0.26595744680851063,
+      "inactive_at_day711_rate": 0.34375
+    },
+    "High Risk": {
+      "n_cohort": 270,
+      "share_of_cohort": 0.1505016722408027,
+      "churned_after_day500_rate_all": 0.5296296296296297,
+      "n_test": 62,
+      "churned_after_day500_rate_test": 0.532258064516129,
+      "inactive_at_day711_rate": 0.5296296296296297
+    }
+  },
+  "tier_rule": "High: risk percentile >= 0.85 or S_30d < 0.85; Medium: risk percentile >= 0.60 or S_30d < 0.95; Low: otherwise (DAY 500 cohort only)",
+  "note": "Tiers describe risk as judged on DAY 500. The test-fold churn rates are out of sample: the scoring model was refit on the train and validation folds."
+}

@@ -1,0 +1,179 @@
+# Course map. scripts/run_notebooks.py and scripts/verify_content.py read this file.
+#
+# tier:   fast  - runs in about a minute, no MCMC or deep-learning training
+#         slow  - MCMC sampling or neural-network training (a few minutes)
+#         data  - needs a downloaded dataset in data/raw/ (never executed in CI)
+# Case studies with tier fast or slow ship their (synthetic) data in the repository and run in CI.
+# origin: new     - written for this course, checked against the full lesson standard
+#         ported  - adapted from the companion survival-analysis project
+
+course: Customer Lifetime Value
+standard: docs/lesson_standard.md
+
+parts:
+  - id: "1"
+    title: Foundations
+    lessons:
+      - id: "1.1"
+        title: What customer lifetime value is
+        path: notebooks/01_foundations/01_what_clv_is.ipynb
+        tier: fast
+        origin: new
+      - id: "1.2"
+        title: Descriptive LTV and the spreadsheet formulas
+        path: notebooks/01_foundations/02_descriptive_ltv_and_heuristics.ipynb
+        tier: fast
+        origin: new
+      - id: "1.3"
+        title: Why naive regression breaks
+        path: notebooks/01_foundations/03_why_naive_regression_breaks.ipynb
+        tier: fast
+        origin: new
+
+  - id: "2"
+    title: Choosing a model
+    lessons:
+      - id: "2.1"
+        title: Choosing a model
+        path: notebooks/02_choosing_a_model/01_choosing_a_model.ipynb
+        tier: fast
+        origin: new
+
+  - id: "3"
+    title: Contractual businesses and survival analysis
+    lessons:
+      - id: "3.1"
+        title: What survival analysis is
+        path: notebooks/03_survival_contractual/01_what_is_survival_analysis.ipynb
+        tier: fast
+        origin: ported
+      - id: "3.2"
+        title: Kaplan-Meier curves and the log-rank test
+        path: notebooks/03_survival_contractual/02_kaplan_meier_and_log_rank.ipynb
+        tier: fast
+        origin: ported
+      - id: "3.3"
+        title: The Cox model as driver analysis
+        path: notebooks/03_survival_contractual/03_cox_model_driver_analysis.ipynb
+        tier: fast
+        origin: ported
+      - id: "3.4"
+        title: Assumptions, validation and leakage
+        path: notebooks/03_survival_contractual/04_assumptions_validation_and_leakage.ipynb
+        tier: fast
+        origin: ported
+      - id: "3.5"
+        title: An end-to-end retention project
+        path: notebooks/03_survival_contractual/05_end_to_end_retention_project.ipynb
+        tier: fast
+        origin: ported
+      - id: "3.6"
+        title: Scoring existing customers from today forward
+        path: notebooks/03_survival_contractual/06_age_conditioned_forward_survival_scoring.ipynb
+        tier: fast
+        origin: ported
+      - id: "3.7"
+        title: "From survival curves to CLV: RMST, Cox and Weibull AFT"
+        path: notebooks/03_survival_contractual/07_from_survival_curves_to_clv.ipynb
+        tier: fast
+        origin: new
+      - id: "3.8"
+        title: "Annual renewals: the shifted-beta-geometric model"
+        path: notebooks/03_survival_contractual/08_discrete_renewals_sbg.ipynb
+        tier: fast
+        origin: new
+      - id: "3.9"
+        title: "When customers cancel: BTYD vs churn vs survival"
+        path: notebooks/03_survival_contractual/09_contractual_vs_btyd_vs_survival.ipynb
+        tier: fast
+        origin: ported
+
+  - id: "4"
+    title: Non-contractual businesses and BTYD models
+    lessons:
+      - id: "4.1"
+        title: BTYD from zero to useful
+        path: notebooks/04_btyd_noncontractual/01_btyd_from_zero.ipynb
+        tier: fast
+        origin: ported
+      - id: "4.2"
+        title: BTYD from zero to useful, Bayesian version
+        path: notebooks/04_btyd_noncontractual/02_btyd_from_zero_pymc.ipynb
+        tier: slow
+        origin: ported
+      - id: "4.3"
+        title: Pareto/NBD and the BTYD family
+        path: notebooks/04_btyd_noncontractual/03_pareto_nbd_and_the_btyd_family.ipynb
+        tier: fast
+        origin: new
+      - id: "4.4"
+        title: "Rare purchases: a hotel group"
+        path: notebooks/04_btyd_noncontractual/04_rare_purchases_hospitality.ipynb
+        tier: slow
+        origin: new
+
+  - id: "5"
+    title: Machine-learning LTV
+    lessons:
+      - id: "5.1"
+        title: Two-stage (hurdle) LTV models
+        path: notebooks/05_machine_learning/01_two_stage_ltv.ipynb
+        tier: fast
+        origin: new
+      - id: "5.2"
+        title: Deep LTV with the zero-inflated lognormal loss
+        path: notebooks/05_machine_learning/02_ziln_deep_ltv.ipynb
+        tier: slow
+        origin: new
+
+  - id: "6"
+    title: Markov-chain LTV
+    lessons:
+      - id: "6.1"
+        title: Markov-chain LTV from zero to useful
+        path: notebooks/06_markov/01_markov_chain_ltv.ipynb
+        tier: fast
+        origin: ported
+
+  - id: "7"
+    title: From model to practice
+    lessons:
+      - id: "7.1"
+        title: "Evaluating CLV: ranking versus finance-grade accuracy"
+        path: notebooks/07_practice/01_evaluating_clv_ranking_vs_finance.ipynb
+        tier: fast
+        origin: new
+      - id: "7.2"
+        title: "The CLV playbook: from a new dataset to decisions"
+        path: notebooks/07_practice/02_playbook_and_operating_procedure.ipynb
+        tier: fast
+        origin: new
+
+case_studies:
+  - id: cs.1
+    title: "Online Retail II: machine learning vs BTYD"
+    path: case_studies/online_retail/clv_prediction_benchmark.ipynb
+    tier: data
+    requires: data/raw/online_retail_II.csv
+  - id: cs.2
+    title: "Online Retail II: Lifetimes vs PyMC-Marketing"
+    path: case_studies/online_retail/library_comparison/BTYD_Library_Comparison_Report.md
+    tier: data
+    requires: data/raw/online_retail_II.csv
+  - id: cs.3
+    title: "Dunnhumby grocery panel: survival, BTYD and ML"
+    path: case_studies/dunnhumby/README.md
+    tier: data
+    requires: data/raw/dunnhumby/transaction_data.csv
+  - id: cs.4
+    title: "Fernhill Fitness: a subscription business"
+    path: case_studies/fernhill_fitness/solution.ipynb
+    tier: fast
+  - id: cs.5
+    title: "Harbor Lane Hotels: a hotel group"
+    path: case_studies/harbor_lane_hotels/solution.ipynb
+    tier: slow
+  - id: cs.6
+    title: "Pixel Forge: a mobile game"
+    path: case_studies/pixel_forge/solution.ipynb
+    tier: slow

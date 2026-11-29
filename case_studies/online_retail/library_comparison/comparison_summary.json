@@ -1,0 +1,127 @@
+{
+  "predicted_purchases": {
+    "pearson_r": 0.9999988648726287,
+    "spearman_r": 0.9999918342577043,
+    "mae": 0.0024557726909273355,
+    "rmse": 0.005028150216994557,
+    "lt_mean": 1.5739816452528348,
+    "pymc_mean": 1.5730853324707113
+  },
+  "p_alive_repeat_customers": {
+    "pearson_r": 0.9999016956706286,
+    "spearman_r": 0.9998807652425213,
+    "mae": 0.0017819718092287745,
+    "lt_mean": 0.8782295152324728,
+    "pymc_mean": 0.8793024949512922,
+    "note": "frequency > 0 only; both libraries return p_alive = 1.0 identically at frequency = 0"
+  },
+  "p_alive_all_customers": {
+    "pearson_r": 0.9999117332841067,
+    "mae": 0.0012701902345653205
+  },
+  "clv": {
+    "population": "repeat customers only (frequency > 0)",
+    "n": 4182,
+    "pearson_r": 0.9999994606298633,
+    "spearman_r": 0.999994449019596,
+    "mae": 1.6703930258755717,
+    "rmse": 5.6150621738673605,
+    "lt_mean": 920.2119918810369,
+    "pymc_mean": 919.4125010032316,
+    "lt_total": 3848326.550046496,
+    "pymc_total": 3844983.0791955143
+  },
+  "clv_all_customers": {
+    "n": 5867,
+    "pearson_r": 0.9999994679217863,
+    "spearman_r": 0.9999901854104717,
+    "mae": 1.2030801912720221,
+    "lt_mean": 706.8087552195434,
+    "pymc_mean": 706.2505894134621
+  },
+  "expected_spend_repeat_customers": {
+    "pearson_r": 0.9999990307880401,
+    "spearman_r": 0.9999988810835954,
+    "mae": 0.3590468074644763
+  },
+  "ranking": {
+    "top50_overlap": 50,
+    "top100_overlap": 100,
+    "rank_spearman": 0.999994449019596
+  },
+  "paired_differences_pymc_minus_lifetimes": {
+    "predicted_purchases_all": {
+      "n": 5867,
+      "mean_diff": -0.000896312782124019,
+      "sd_diff": 0.0049480391084055836,
+      "q025_diff": -0.01179422155786134,
+      "q975_diff": 0.005383971341479311,
+      "median_abs_diff": 0.0011082311337548,
+      "max_abs_diff": 0.08282852048821354
+    },
+    "p_alive_repeat": {
+      "n": 4182,
+      "mean_diff": 0.001072979718819339,
+      "sd_diff": 0.0028438220265467524,
+      "q025_diff": -0.0024932401320223035,
+      "q975_diff": 0.01009397397777822,
+      "median_abs_diff": 0.0006419643450719104,
+      "max_abs_diff": 0.010995025705002826
+    },
+    "expected_spend_repeat": {
+      "n": 4182,
+      "mean_diff": 0.010048440435030968,
+      "sd_diff": 0.6269483812212063,
+      "q025_diff": -1.4250047459683315,
+      "q975_diff": 0.6430848076775959,
+      "median_abs_diff": 0.26067820113779305,
+      "max_abs_diff": 12.252678216142613
+    },
+    "clv_repeat": {
+      "n": 4182,
+      "mean_diff": -0.7994908778052994,
+      "sd_diff": 5.5585182984834685,
+      "q025_diff": -7.705724872196669,
+      "q975_diff": 2.214488796151053,
+      "median_abs_diff": 0.7656892253279608,
+      "max_abs_diff": 218.52267233940802
+    },
+    "clv_all": {
+      "n": 5867,
+      "mean_diff": -0.5581658060812156,
+      "sd_diff": 4.708151574203367,
+      "q025_diff": -6.345347734141501,
+      "q975_diff": 2.0250110505114005,
+      "median_abs_diff": 0.42458915651320694,
+      "max_abs_diff": 218.52267233940802,
+      "largest_gap_customer": {
+        "lifetimes_clv": 54910.08583575117,
+        "pymc_clv": 54691.56316341176,
+        "lifetimes_clv_rank": 4
+      }
+    }
+  },
+  "uncertainty": {
+    "horizon_days": 180,
+    "n_simulations_per_customer": 1000,
+    "n_customers": 5867,
+    "sim_mean_purchases": 1.5737160388614284,
+    "analytic_mean_purchases": 1.5739816452528348,
+    "sim_mean_value": 731.3614143263355,
+    "analytic_mean_value": 731.6341869995807,
+    "median_parameter_sd": 4.390287358505083,
+    "median_predictive_sd": 503.16069591079645,
+    "median_ratio_predictive_to_parameter_sd": 119.06810184908441,
+    "median_pymc_clv_6m_posterior_sd": 2.9015975901153994,
+    "share_zero_in_half_or_more_draws": 0.5057099028464291
+  },
+  "timing_seconds": {
+    "lifetimes_bgf_fit": 0.06190204620361328,
+    "lifetimes_gg_fit": 0.021116018295288086,
+    "lifetimes_clv": 0.01758575439453125,
+    "pymc_bgf_map": 1.7718470096588135,
+    "pymc_bgf_mcmc": 9.942368984222412,
+    "pymc_gg_mcmc": 6.735209941864014,
+    "pymc_clv": 10.963025093078613
+  }
+}

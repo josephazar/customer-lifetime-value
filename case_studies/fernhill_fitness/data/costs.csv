@@ -1,0 +1,16 @@
+cost_item,applies_to,unit,value_usd,effective_from,effective_to
+visit_cost,BASIC,usd_per_visit,1.6,2021-01-01,2023-12-31
+visit_cost,BASIC,usd_per_visit,1.75,2024-01-01,
+visit_cost,PLUS,usd_per_visit,2.2,2021-01-01,2023-12-31
+visit_cost,PLUS,usd_per_visit,2.4,2024-01-01,
+visit_cost,PREMIUM,usd_per_visit,3.3,2021-01-01,2023-12-31
+visit_cost,PREMIUM,usd_per_visit,3.6,2024-01-01,
+visit_cost,ANNUAL,usd_per_visit,2.2,2021-01-01,2023-12-31
+visit_cost,ANNUAL,usd_per_visit,2.4,2024-01-01,
+member_admin,all,usd_per_member_month,3.2,2021-01-01,2023-12-31
+member_admin,all,usd_per_member_month,3.5,2024-01-01,
+onboarding,all,usd_per_new_membership,18.0,2021-01-01,
+card_fee_pct,all,share_of_amount_collected,0.029,2021-01-01,
+card_fee_fixed,all,usd_per_successful_charge,0.3,2021-01-01,
+retry_fee,all,usd_per_extra_attempt,0.1,2021-01-01,
+dunning_platform,chain,usd_per_month,1500.0,2025-03-01,

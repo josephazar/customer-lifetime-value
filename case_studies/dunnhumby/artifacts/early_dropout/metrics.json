@@ -1,0 +1,34 @@
+{
+  "train_size": 1213,
+  "val_size": 298,
+  "test_size": 987,
+  "train_churn_rate": 0.32481450948062657,
+  "val_churn_rate": 0.3288590604026846,
+  "test_churn_rate": 0.3029381965552178,
+  "n_features": 25,
+  "results": {
+    "LogReg": {
+      "auc": 0.7466798242202692,
+      "pr_auc": 0.5336564133416045,
+      "val_auc": 0.7000510204081632,
+      "f1_at_val_threshold": 0.565266742338252,
+      "threshold_from_val": 0.47857714037403787
+    },
+    "RandomForest": {
+      "auc": 0.7430582562028466,
+      "pr_auc": 0.518148521323195,
+      "val_auc": 0.6823979591836736,
+      "f1_at_val_threshold": 0.5683930942895087,
+      "threshold_from_val": 0.4631304187670518
+    },
+    "XGBoost": {
+      "auc": 0.7127318775764175,
+      "pr_auc": 0.4961708635130808,
+      "val_auc": 0.6708418367346938,
+      "f1_at_val_threshold": 0.5236768802228412,
+      "threshold_from_val": 0.5040013194084167
+    }
+  },
+  "best_model": "LogReg",
+  "selection_rule": "max validation AUC; test reported once"
+}

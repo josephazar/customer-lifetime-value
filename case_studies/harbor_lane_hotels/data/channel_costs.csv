@@ -1,0 +1,9 @@
+channel,valid_from,valid_to,commission_rate,fee_rate,fee_per_booking_usd,note
+direct_web,2021-01-01,,0.0,0.035,0.0,booking engine and card fees
+call_center,2021-01-01,,0.0,0.02,11.0,card fees and agent time per booking
+ota_a,2021-01-01,2023-12-31,0.17,0.0,0.0,commission on room revenue
+ota_a,2024-01-01,,0.18,0.0,0.0,commission on room revenue
+ota_b,2021-01-01,,0.15,0.0,0.0,commission on room revenue
+gds,2021-01-01,2022-06-30,0.08,0.0,8.0,travel-agency commission and GDS fee per booking
+gds,2022-07-01,,0.08,0.0,8.5,travel-agency commission and GDS fee per booking
+wholesale,2021-01-01,,0.0,0.0,0.0,net rates: room revenue is already net of the wholesaler's margin

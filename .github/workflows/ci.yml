@@ -1,0 +1,41 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  gate:
+    name: Content gate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install PyYAML==6.0.3 pytest==8.4.2
+      - name: Check every committed notebook and document
+        run: python scripts/verify_content.py
+      - name: Course tests
+        run: pytest -q tests
+
+  execute:
+    name: Execute every lesson
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install CPU-only PyTorch, then the course requirements
+        run: |
+          pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements.txt
+      - name: Run all lessons top to bottom (case studies need downloaded data and are skipped)
+        run: python scripts/run_notebooks.py --tier all
+      - name: Gate the freshly executed notebooks
+        run: python scripts/verify_content.py

@@ -1,0 +1,72 @@
+{
+  "baskets_per_household": {
+    "min": 1,
+    "p25": 38.0,
+    "median": 78.0,
+    "p75": 142.0,
+    "max": 1298,
+    "mean": 110.2156
+  },
+  "inter_basket_gaps": {
+    "n": 273039,
+    "median": 2.0,
+    "mean": 5.6697358252850325,
+    "p90": 12.0,
+    "p95": 20.0,
+    "p99": 54.0
+  },
+  "top_departments_share_of_total": {
+    "GROCERY": 0.5080781128128997,
+    "DRUG GM": 0.13097915247016675,
+    "PRODUCE": 0.06918296966588833,
+    "MEAT": 0.06810925445114491,
+    "KIOSK-GAS": 0.06754279564444494,
+    "MEAT-PCKGD": 0.051187048924871185,
+    "DELI": 0.03237576909937615,
+    "PASTRY": 0.015108992755245776,
+    "MISC SALES TRAN": 0.014888101360384293,
+    "NUTRITION": 0.01212159121730393,
+    "SEAFOOD-PCKGD": 0.007830475963108796,
+    "FLORAL": 0.004921330012875796,
+    "COSMETICS": 0.0040162079690831964,
+    "SALAD BAR": 0.003841578144175203,
+    "SEAFOOD": 0.003660828512387514
+  },
+  "top5_departments_share_of_total": 0.8438922850445447,
+  "demographics": {
+    "total_households": 2500,
+    "with_demographics": 801,
+    "pct": 0.3204
+  },
+  "observation_window_days": 711,
+  "total_transactions": 2576815,
+  "total_baskets": 275539,
+  "one_timer_households": 3,
+  "basket_quantity": {
+    "excluded_departments": [
+      "KIOSK-GAS",
+      "MISC SALES TRAN"
+    ],
+    "median_quantity_per_line_by_department": {
+      "KIOSK-GAS": 10005.0,
+      "MISC SALES TRAN": 3.0
+    },
+    "share_of_lines_with_quantity_over_100_by_department": {
+      "KIOSK-GAS": 0.9187633165601342,
+      "MISC SALES TRAN": 0.47911794186435014
+    },
+    "median_quantity_per_line_other_departments": 1.0,
+    "max_quantity_per_line_other_departments": 144,
+    "all_lines": {
+      "mean": 946.0768820384773,
+      "median": 8.0,
+      "max": 89638
+    },
+    "item_lines_only (used by the pipeline)": {
+      "mean": 12.141101622637812,
+      "median": 6.0,
+      "max": 350
+    },
+    "share_of_all_quantity_from_excluded_departments": 0.9871668974761567
+  }
+}

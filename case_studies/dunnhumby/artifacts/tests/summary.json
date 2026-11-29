@@ -1,0 +1,141 @@
+{
+  "passed": 27,
+  "total": 27,
+  "assertions": [
+    {
+      "section": "1. Landmark features reference no post-t0 data",
+      "assertion": "max last_pre_day (500) <= landmark (500)",
+      "passed": true
+    },
+    {
+      "section": "1. Landmark features reference no post-t0 data",
+      "assertion": "max last_pre_t0 (500) <= landmark (500)",
+      "passed": true
+    },
+    {
+      "section": "1. Landmark features reference no post-t0 data",
+      "assertion": "min last_pre_t0 (486) >= landmark - window (486)",
+      "passed": true
+    },
+    {
+      "section": "1. Landmark features reference no post-t0 data",
+      "assertion": "n_baskets_pre matches recomputation from DAY <= t0 rows of processed baskets",
+      "passed": true
+    },
+    {
+      "section": "1. Landmark features reference no post-t0 data",
+      "assertion": "spend_last_30d_pre_t0 matches recomputation from DAY <= t0 rows of processed baskets",
+      "passed": true
+    },
+    {
+      "section": "2. No feature |corr| > 0.7 with event_observed or event_time",
+      "assertion": "no features with |corr(event)| > 0.7; found []",
+      "passed": true
+    },
+    {
+      "section": "2. No feature |corr| > 0.7 with event_observed or event_time",
+      "assertion": "no features with |corr(event_time)| > 0.7; found []",
+      "passed": true
+    },
+    {
+      "section": "3. Scorecard S(30d) >= S(60d) >= S(90d) >= S(180d)",
+      "assertion": "S_30d_from_day500 >= S_60d_from_day500: violations=0/1794",
+      "passed": true
+    },
+    {
+      "section": "3. Scorecard S(30d) >= S(60d) >= S(90d) >= S(180d)",
+      "assertion": "S_60d_from_day500 >= S_90d_from_day500: violations=0/1794",
+      "passed": true
+    },
+    {
+      "section": "3. Scorecard S(30d) >= S(60d) >= S(90d) >= S(180d)",
+      "assertion": "S_90d_from_day500 >= S_180d_from_day500: violations=0/1794",
+      "passed": true
+    },
+    {
+      "section": "4. Scorecard shape, acceptable null columns, tiers inside the cohort",
+      "assertion": "scorecard has 2500 rows (got 2500)",
+      "passed": true
+    },
+    {
+      "section": "4. Scorecard shape, acceptable null columns, tiers inside the cohort",
+      "assertion": "household_key is unique across scorecard",
+      "passed": true
+    },
+    {
+      "section": "4. Scorecard shape, acceptable null columns, tiers inside the cohort",
+      "assertion": "only expected columns have nulls; unexpected=[]",
+      "passed": true
+    },
+    {
+      "section": "4. Scorecard shape, acceptable null columns, tiers inside the cohort",
+      "assertion": "risk_tier_day500 assigned only inside the landmark cohort (outside with a tier: 0, inside without: 0)",
+      "passed": true
+    },
+    {
+      "section": "5. CLV benchmark: disjoint splits, headline predictions reproduced from DAY <= calibration end",
+      "assertion": "train ∩ val = ∅ (overlap = 0)",
+      "passed": true
+    },
+    {
+      "section": "5. CLV benchmark: disjoint splits, headline predictions reproduced from DAY <= calibration end",
+      "assertion": "train ∩ test = ∅ (overlap = 0)",
+      "passed": true
+    },
+    {
+      "section": "5. CLV benchmark: disjoint splits, headline predictions reproduced from DAY <= calibration end",
+      "assertion": "val ∩ test = ∅ (overlap = 0)",
+      "passed": true
+    },
+    {
+      "section": "5. CLV benchmark: disjoint splits, headline predictions reproduced from DAY <= calibration end",
+      "assertion": "clv_benchmark.parquet households == test fold (|bench|=625, |test|=625, diff=0)",
+      "passed": true
+    },
+    {
+      "section": "5. CLV benchmark: disjoint splits, headline predictions reproduced from DAY <= calibration end",
+      "assertion": "no household appears in more than one split (unique=2498, sum=2498)",
+      "passed": true
+    },
+    {
+      "section": "5. CLV benchmark: disjoint splits, headline predictions reproduced from DAY <= calibration end",
+      "assertion": "stored pred_* columns belong to the time-shifted protocol (headline = 'time_shifted')",
+      "passed": true
+    },
+    {
+      "section": "5. CLV benchmark: disjoint splits, headline predictions reproduced from DAY <= calibration end",
+      "assertion": "LinearRegression test predictions reproduced from baskets cut at DAY 450 (max abs difference $0.00e+00)",
+      "passed": true
+    },
+    {
+      "section": "5. CLV benchmark: disjoint splits, headline predictions reproduced from DAY <= calibration end",
+      "assertion": "RandomForest test predictions reproduced from baskets cut at DAY 450 (max abs difference $9.09e-13)",
+      "passed": true
+    },
+    {
+      "section": "5. CLV benchmark: disjoint splits, headline predictions reproduced from DAY <= calibration end",
+      "assertion": "XGBoost test predictions reproduced from baskets cut at DAY 450 (max abs difference $0.00e+00)",
+      "passed": true
+    },
+    {
+      "section": "5. CLV benchmark: disjoint splits, headline predictions reproduced from DAY <= calibration end",
+      "assertion": "BTYD_GG test predictions reproduced from baskets cut at DAY 450 (max abs difference $0.00e+00)",
+      "passed": true
+    },
+    {
+      "section": "5. CLV benchmark: disjoint splits, headline predictions reproduced from DAY <= calibration end",
+      "assertion": "every test household gets a positive BTYD prediction (zeros = 0)",
+      "passed": true
+    },
+    {
+      "section": "6. Survival event_time definition is self-consistent",
+      "assertion": "event=1 HHs have event_time = max(last_overall + 14 - 500, 1)",
+      "passed": true
+    },
+    {
+      "section": "6. Survival event_time definition is self-consistent",
+      "assertion": "event=0 HHs have event_time = 211 (= MAX_DAY - t0)",
+      "passed": true
+    }
+  ]
+}

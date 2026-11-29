@@ -1,0 +1,13 @@
+version,release_date,ios_rollout,android_rollout,notes
+1.4.3,2023-11-14,all players on release day,"staged: 10% on release day, 100% after 7 days",Bug fixes
+1.5.0,2024-03-12,all players on release day,"staged: 10% on release day, 100% after 7 days",Chapters 9 to 12; two new puzzle types
+1.5.1,2024-04-02,all players on release day,"staged: 10% on release day, 100% after 7 days",Bug fixes
+1.6.0,2024-06-25,all players on release day,"staged: 10% on release day, 100% after 7 days",Daily quests and a new map screen
+1.6.2,2024-07-23,all players on release day,"staged: 10% on release day, 100% after 7 days",Performance fixes on low-memory Android devices
+1.7.0,2024-10-08,all players on release day,"staged: 10% on release day, 100% after 7 days",Chapters 13 to 16; autumn decorations
+1.7.1,2024-11-19,all players on release day,"staged: 10% on release day, 100% after 7 days",Bug fixes
+2.0.0,2025-02-18,all players on release day,"staged: 10% on release day, 100% after 7 days",New first-week experience with a starter pack offer; daily login rewards; fewer interstitial ads
+2.0.1,2025-03-04,all players on release day,"staged: 10% on release day, 100% after 7 days",Bug fixes
+2.1.0,2025-05-06,all players on release day,"staged: 10% on release day, 100% after 7 days",Chapters 17 to 20
+2.1.2,2025-06-10,all players on release day,"staged: 10% on release day, 100% after 7 days",Bug fixes
+2.2.0,2025-09-16,all players on release day,"staged: 10% on release day, 100% after 7 days",Bug fixes and performance

@@ -1,0 +1,90 @@
+{
+  "landmark_day": 500,
+  "churn_window_days": 14,
+  "n_train": 1076,
+  "n_val": 359,
+  "n_test": 359,
+  "event_rate_train": 0.2379182156133829,
+  "event_rate_test": 0.23676880222841226,
+  "feature_count": 53,
+  "eval_times": [
+    10.0,
+    18.333333333333336,
+    26.666666666666668,
+    35.0,
+    43.333333333333336,
+    51.66666666666667,
+    60.0,
+    68.33333333333334,
+    76.66666666666667,
+    85.0,
+    93.33333333333334,
+    101.66666666666667,
+    110.0,
+    118.33333333333334,
+    126.66666666666667,
+    135.0,
+    143.33333333333334,
+    151.66666666666669,
+    160.0,
+    168.33333333333334,
+    176.66666666666669,
+    185.0,
+    193.33333333333334,
+    201.66666666666669,
+    210.0
+  ],
+  "test_metrics": {
+    "CoxPH": {
+      "c_index_val_ipcw": 0.6947557149260422,
+      "c_index_test_ipcw": 0.736565158978952,
+      "mean_td_auc": 0.7664071480564969,
+      "ibs": 0.04020665933419953,
+      "ibs_skill_vs_km_null": 0.06806863902401106
+    },
+    "CoxNet": {
+      "c_index_val_ipcw": 0.6929627969520394,
+      "c_index_test_ipcw": 0.7428347514554411,
+      "mean_td_auc": 0.7766337275949512,
+      "ibs": 0.04024618333810524,
+      "ibs_skill_vs_km_null": 0.06715253061408544
+    },
+    "RSF": {
+      "c_index_val_ipcw": 0.6746600926340953,
+      "c_index_test_ipcw": 0.7231676369607404,
+      "mean_td_auc": 0.7557908488116681,
+      "ibs": 0.03967489511844614,
+      "ibs_skill_vs_km_null": 0.0803941531928507
+    },
+    "GBSA": {
+      "c_index_val_ipcw": 0.6612132078290751,
+      "c_index_test_ipcw": 0.7142483952828781,
+      "mean_td_auc": 0.7361072781866831,
+      "ibs": 0.04080857272247165,
+      "ibs_skill_vs_km_null": 0.0541171699785592
+    },
+    "XGBoost_AFT": {
+      "c_index_val_ipcw": 0.6722695353354251,
+      "c_index_test_ipcw": 0.7352589938796835,
+      "mean_td_auc": 0.7709439820658351,
+      "ibs": 0.04639011452994477,
+      "ibs_skill_vs_km_null": -0.07525477832848027
+    }
+  },
+  "km_null_test_ibs": 0.04314336979935097,
+  "best_model": "CoxPH",
+  "selection_rule": "max validation IPCW C-index; test reported once",
+  "tuning": {
+    "CoxNet_alpha": 0.033169766536409594,
+    "CoxNet_alpha_rule": "5-fold CV inside the training fold (Harrell's C)",
+    "GBSA_n_estimators": 100,
+    "GBSA_rule": "5-fold CV inside the training fold over 100/200/300",
+    "XGBoost_AFT_rounds": 93,
+    "XGBoost_AFT_rule": "early stopping on an inner 80/20 split of the training fold",
+    "CoxPH": "fixed ridge penalizer 0.1, not tuned",
+    "RSF": "fixed settings, not tuned"
+  },
+  "feature_importance": "RSF permutation importance on the validation fold",
+  "hr_inference_note": "cox_hazard_ratios.csv comes from an unpenalized Cox fit on the curated INFERENCE_FEATURES subset (penalized fits give biased SEs/p-values)",
+  "ph_violations_p_lt_0.05": []
+}

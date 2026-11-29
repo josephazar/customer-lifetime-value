@@ -1,0 +1,34 @@
+{
+  "n_households": 2500,
+  "n_repeat": 2497,
+  "bgnbd_penalizer_full_window": 1e-05,
+  "bgnbd_penalizer_calibration": 0.0,
+  "bgnbd_params": {
+    "r": 1.473253892095613,
+    "alpha": 10.56788519699472,
+    "a": 0.024349735756231464,
+    "b": 17.716225466116153
+  },
+  "bgnbd_mean_dropout_prob_per_purchase": 0.001372544885335033,
+  "gamma_gamma_params": {
+    "p": 0.2777043674035634,
+    "q": 4.150510227009817,
+    "v": 420.68427414730337
+  },
+  "gamma_gamma_implied_mean_spend": 37.08156832094616,
+  "observed_mean_spend_repeat": 35.97993637610615,
+  "p_alive_median": 0.9993696915616521,
+  "p_alive_mean": 0.9613200262822149,
+  "freq_monetary_corr_repeat": -0.01687729692742906,
+  "near_zero_dropout_flag": true,
+  "near_zero_dropout_note": "a < 0.05: the model says almost no household has dropped out, which is plausible for a loyal frequent-shopper panel; p_alive is near 1 for nearly all households and is not used as a churn signal",
+  "clv_180d_median": 578.9975641552201,
+  "clv_180d_mean": 863.5216109551076,
+  "clv_180d_note": "undiscounted expected spend over the next 180 days",
+  "holdout_mae": 9.235627706658214,
+  "holdout_rmse": 14.002966242169064,
+  "holdout_pearson_r": 0.8115174922603586,
+  "calibration_end_day": 450,
+  "holdout_end_day": 630,
+  "holdout_window_days": 180.0
+}
